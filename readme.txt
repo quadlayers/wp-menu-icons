@@ -4,12 +4,12 @@ Donate link: https://quadlayers.com/products/wp-menu-icons/
 Tags: menu, megamenu, mega menu, menu icons, menu icons
 Requires at least: 4.7
 Requires PHP: 5.6
-Tested up to: 7.1
-Stable tag: 3.4.7
+Tested up to: 7.2
+Stable tag: 3.4.8
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 WC requires at least: 4.0
-WC tested up to: 11.3.1
+WC tested up to: 11.4.1
 
 WP Menu Icons allows you to add icons to your WordPress menu items.
 
@@ -52,6 +52,10 @@ Features included:
 After installation, go to Appearance > Menus and add your WordPress menu icons.
 
 == Changelog ==
+
+= 3.4.8 =
+* WooCommerce 11.4.1 compatibility
+* WordPress 7.2 compatibility
 
 = 3.4.7 =
 * WooCommerce 11.3.1 compatibility
